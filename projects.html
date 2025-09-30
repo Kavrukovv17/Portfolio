@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекти - Моето Портфолио</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2>Портфолио</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="about.html">За мен</a></li>
+                <li><a href="education.html">Образование</a></li>
+                <li><a href="projects.html" class="active">Проекти</a></li>
+                <li><a href="contact.html">Контакти</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="fade-in">Моите Проекти</h1>
+                <p>Разгледайте моите последни и най-добри проекти</p>
+            </div>
+        </section>
+
+        <section class="projects-section">
+    <div class="container">
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://www.infowayltd.com/wp-content/uploads/2017/09/REST-API.png" alt="RagnarWrapper проект">
+                </div>
+                <div class="project-content">
+                    <h3>RagnarWrapper</h3>
+                    <p>Java библиотека за комуникация с REST API, използваща HttpClient за заявки и Jackson за сериализация и десериализация на JSON.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">HttpClient</span>
+                        <span class="tech-tag">Jackson</span>
+                        <span class="tech-tag">REST API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Kavrukovv17/RagnarWrapper" class="project-link" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi58lpw79y_lqw16cUffpmtwDuW87cXM-5yg&s" alt="Mini-ORM проект">
+                </div>
+                <div class="project-content">
+                    <h3>Mini-ORM</h3>
+                    <p>Лека ORM библиотека, която мапва Java обекти към SQL таблици чрез Reflection. Поддържа CRUD операции и автоматично генериране на SQL.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">Reflection</span>
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">ORM</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Kavrukovv17/Mini-ORM" class="project-link" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://voffice.com.sg/wp-content/uploads/2024/10/car-dealer-singapore.jpg" alt="Car Dealership проект">
+                </div>
+                <div class="project-content">
+                    <h3>Car-Dealership</h3>
+                    <p>JavaFX приложение за управление на автокъща. Включва CRUD операции, връзка с база данни и MVC архитектура за по-добра поддръжка.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaFX</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">MVC</span>
+                        <span class="tech-tag">CRUD</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Kavrukovv17/Car-Dealership" class="project-link" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Портфолио</h3>
+                <p>Професионално портфолио на Георги Кавръков</p>
+            </div>
+            <div class="footer-section">
+                <h3>Бързи връзки</h3>
+                <ul>
+                    <li><a href="index.html">Начало</a></li>
+                    <li><a href="about.html">За мен</a></li>
+                    <li><a href="education.html">Образование</a></li>
+                    <li><a href="projects.html">Проекти</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Социални мрежи</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100082331617467&locale=bg_BG" aria-label="Facebook">📘</a>
+                    <a href="https://www.instagram.com/nt.kvr" aria-label="Instagram">💼</a>
+                    <a href="https://github.com/Kavrukovv17" aria-label="GitHub">🐙</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Георги Кавръков. Всички права запазени.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
